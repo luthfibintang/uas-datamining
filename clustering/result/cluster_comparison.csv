@@ -1,0 +1,4 @@
+Cluster,Risk Level,Jumlah Pasien,Usia (mean),Tekanan Darah,Kolesterol,Detak Jantung Maks,ST Depression,Laki-laki (%),Gula Darah Tinggi (%),Angina Olahraga (%),Penyakit Jantung (%)
+0,Medium Risk,177,56.8,134.9,254.2,145.9,1.2,66.7,17.5,35.0,55.9
+1,Low Risk,305,47.2,127.9,236.9,152.3,0.3,64.3,5.6,6.6,12.1
+2,High Risk,436,56.5,134.0,252.0,122.8,1.2,94.0,20.9,65.8,85.3

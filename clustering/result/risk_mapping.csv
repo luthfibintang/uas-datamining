@@ -1,0 +1,4 @@
+Cluster,Risk Level,Patient Count,Heart Disease Rate
+0,Medium Risk,177,0.559322033898305
+1,Low Risk,305,0.12131147540983607
+2,High Risk,436,0.8532110091743119
